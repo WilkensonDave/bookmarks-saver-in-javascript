@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html{
+    max-width: 100%;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    padding: 40px;
+    margin: 10px auto;
+    box-shadow: 0 4px 8px #333;
+    border-radius: 12px;
+}
+
+.container form{
+    display: grid;
+    padding: 20px;
+    width: 100%;
+    align-items: center;
+}
+h1{
+    color:#219ebc;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+input{
+    height: 50px;
+    width: 100%;
+    display: block;
+    margin-bottom: 12px;
+    border: 2px solid;
+    border-radius: 5px;
+    font-size: 22px;
+}
+
+button[type="submit"]{
+    padding: 10px 16px;
+    margin-top: 10px;
+    background-color: #219ebc;
+    font-size: 25px;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+    animation: scaleUp 0.2s ease;
+}
+
+
+button:hover{
+    transform: scale(1.1);
+    background: linear-gradient(135deg, #00b4d8, #90e0ef);
+}
+
+.bookmark-list{
+    display: flex;
+    flex-direction: column;
+}
+
+.bookmark{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0096c7;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 15px;
+    transition: all 0.2s ease;
+    animation: slideIn 0.2s ease;
+}
+
+@keyframes slideIn {
+
+    from{
+        opacity: 0;
+        transform: scaleX(-20px)
+    }
+    to{
+        opacity: 1;
+        transform: scaleX(0px);
+    }
+}
+
+.remove{
+    background-color: #ae2012;
+    color: white;
+    padding: 6px;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+li span{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+li a{
+    text-decoration: none;
+    color: #fff;
+}
+
+li a:hover{
+    font-size: 22px;
+    transform: scale(1.1);
+}
